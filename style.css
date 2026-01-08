@@ -1,0 +1,37 @@
+@media screen and (max-width: 768px) {
+    .firstsection {
+        flex-direction: column-reverse; /* Image on top, text below */
+        margin: 50px 0;
+    }
+    .firstsection > div {
+        width: 80%; /* Expand to fill screen */
+        text-align: center;
+    }
+    nav {
+        flex-direction: column;
+        height: auto;
+        padding: 10px;
+    }
+    .secondSection {
+        height: auto; /* Allow work experience to grow */
+    }
+}
+
+.vertical:hover {
+    background-color: #9c97f1;
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #9c97f1;
+    color: #12123e;
+}
+
+nav {
+    background: rgba(18, 18, 62, 0.8);
+    backdrop-filter: blur(10px); /* Glass effect */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
